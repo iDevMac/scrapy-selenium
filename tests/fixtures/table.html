@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><body>
+<table class="wikitable"><tr><th>Team</th><th>Stadium</th></tr><tr><td>Lions</td><td>Den</td></tr></table>
+<div id="late"></div>
+<script>
+// Added after load, so the test covers content that JavaScript renders.
+setTimeout(() => { document.getElementById("late").innerHTML = `
+<table class="wikitable"><tbody>
+<tr><th>Pos</th><th>Team<span> v t e</span></th><th>Pld</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th><th>Qualification</th></tr>
+<tr><td>1</td><th><a>Lions</a> (C)</th><td>2</td><td>2</td><td>0</td><td>0</td><td>5</td><td>1</td><td>+4</td><td>6</td><td rowspan="2">Cup</td></tr>
+<tr><td>2</td><th><a>Bears</a></th><td>2</td><td>0</td><td>1</td><td>1</td><td>2</td><td>4</td><td>−2</td><td>1</td></tr>
+<tr><td>3</td><th><a>Foxes</a> (R)</th><td>2</td><td>0</td><td>1</td><td>1</td><td>1</td><td>3</td><td>−2</td><td>0<sup>[a]</sup></td><td>Relegation</td></tr>
+</tbody></table>`; }, 300);
+</script></body></html>
